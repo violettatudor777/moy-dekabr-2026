@@ -1,0 +1,19 @@
+{
+  "name": "Мой декабрь — Таро и привычки",
+  "short_name": "Мой декабрь",
+  "description": "Трекер двух привычек с ежедневной картой Таро",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d8c9e5",
+  "theme_color": "#35294f",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
