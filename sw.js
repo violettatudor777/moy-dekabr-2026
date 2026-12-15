@@ -1,5 +1,5 @@
-const CACHE = 'december-ritual-v3';
-const FILES = ['./', './index.html', './manifest.webmanifest', './december-moon-tarot.png', './app-icon.svg'];
+const CACHE = 'december-ritual-v4';
+const FILES = ['./', './index.html', './manifest.webmanifest', './assets/december-moon-tarot.png', './assets/app-icon.svg', './cultural-journal.html', './journal.webmanifest'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)));
   self.skipWaiting();
