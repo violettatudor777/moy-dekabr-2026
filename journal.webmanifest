@@ -1,0 +1,19 @@
+{
+  "name": "Полка впечатлений — культурный дневник",
+  "short_name": "Моя полка",
+  "description": "Личный дневник книг, фильмов, сериалов и лекций",
+  "lang": "ru",
+  "start_url": "./cultural-journal.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ded4e5",
+  "theme_color": "#35294f",
+  "icons": [
+    {
+      "src": "assets/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
